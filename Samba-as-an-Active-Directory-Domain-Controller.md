@@ -1,4 +1,4 @@
-This section describes how to set up Samba as an Active Directory Domain Controller
+# **This section describes how to set up Samba as an Active Directory Domain Controller**
 
 ---------------------------------Prerequisites--------------------------------------
 1. An installed version of Debian (in this case we are going to install it on Debian 11)
@@ -44,8 +44,9 @@ a) - With sudo privileges edit the /etc/hostname file and give a name for your A
        dns-nameservers 1.1.1.1 8.8.8.8
 
   c) - Now edit the /etc/hosts file, and select a DNS domain for your AD forest. after this step the hosts file should look like this:
-    127.0.0.1     localhost
-    192.168.1.200     SambaDC1.example.com     SambaDC1
+
+       127.0.0.1          localhost
+       192.168.1.200      sambadc1.example.com      sambadc1
 
   d) - Execute the following command # unlink /etc/resolv.conf, then edit the /etc/resolv.conf, add the following content:
     nameserver 192.168.1.200
