@@ -1,10 +1,10 @@
 This section describes how to set up Samba as an Active Directory Domain Controller
 
----------------------------------Pre-requsits--------------------------------------
+---------------------------------Prerequisites--------------------------------------
 1. An installed version of Debian (in this case we are going to install it on Debian 11)
 
 
-----------------------------------Sarting the process-------------------------------
+----------------------------------Starting the process-------------------------------
 Files we are going to edit: 
   /etc/hosts
   /etc/resolv.conf
@@ -18,8 +18,8 @@ a) - With sudo privileges edit the /etc/hostname file and give a name for your A
     the hostname file should look like this:
     SambaDC1
 
- b) -  Use a static IP address on the DC, by editting the /etc/network/interfaces file
-      Ths interfaces file should have the following content: 
+ b) -  Use a static IP address on the DC, by editing the /etc/network/interfaces file
+      The interfaces file should have the following content: 
 
       # This file describes the network interfaces available on your system
       # and how to activate them. For more information, see interfaces(5).
@@ -80,7 +80,7 @@ a) - With sudo privileges edit the /etc/hostname file and give a name for your A
           ############################Optional - My own preference##################################
           apt install bind9 bind9utils vim locate firewalld dnsutils net-tools wget curl ntp isc-dhcp-server ntpdate bzip2 -y
 
-          2b ) - Now download your prefered version of samba - in this case we are going to download the latest version 4.15.1
+          2b ) - Now download your preferred version of samba - in this case we are going to download the latest version 4.15.1
           # wget https://download.samba.org/pub/samba/stable/samba-4.15.1.tar.gz
 
           After the download is finished extract the content by enter the following command:
