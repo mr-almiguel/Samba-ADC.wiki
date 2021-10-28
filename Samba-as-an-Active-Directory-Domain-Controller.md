@@ -2,6 +2,8 @@ This section describes how to set up Samba as an Active Directory Domain Control
 
 ---------------------------------Prerequisites--------------------------------------
 1. An installed version of Debian (in this case we are going to install it on Debian 11)
+2. root permission
+3. Internet access to download the packages
 
 
 ----------------------------------Starting the process-------------------------------
@@ -64,8 +66,13 @@ a) - With sudo privileges edit the /etc/hostname file and give a name for your A
 
       2a) - Package Dependencies Required to Build Samba - Debian / Ubuntu
       To build samba from source we need to install to following dependencies on our Debian 11 system:
+        
+      Let's first update our repository by issuing the following command
+        # sudo apt update
 
-        apt-get install acl attr autoconf bind9utils bison build-essential \
+      Now let's install the necessary packages to build samba:
+
+        # sudo apt-get install acl attr autoconf bind9utils bison build-essential \
           debhelper dnsutils docbook-xml docbook-xsl flex gdb libjansson-dev krb5-user \
           libacl1-dev libaio-dev libarchive-dev libattr1-dev libblkid-dev libbsd-dev \
           libcap-dev libcups2-dev libgnutls28-dev libgpgme-dev libjson-perl python3-iso8601 \
