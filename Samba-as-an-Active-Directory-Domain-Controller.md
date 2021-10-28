@@ -108,7 +108,12 @@ a) - With sudo privileges edit the /etc/hostname file and give a name for your A
 
           # make
 
-          if the make command finishes successfully, proceed with the following command
+          if the make command finishes successfully, the message similar to the below will be displayed:
+          Waf: Leaving directory `/home/downloads/samba-4.15.1/bin/default'
+          'build' finished successfully (18m48.818s)
+
+
+           If so please proceed with the following command
           # make install 
 
           2c ) - The AD provisioning requires root permissions to create files and set permissions.
