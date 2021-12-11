@@ -99,7 +99,7 @@ a) - With sudo privileges edit the /etc/hostname file and give a name for your A
           # cd samba-4.15.1
 
           # Now execute the following command 
-          ./configure --enable-debug --enable-selftest --with-ads --with-systemd --with-winbind --enable-fhs –-enable-cups --sbindir=/sbin/ --sysconfdir=/etc/ --mandir=/usr/share/man/ --localstatedir=/var --prefix=/usr
+          ./configure --enable-debug --enable-selftest --with-ads --with-systemd --with-winbind --enable-fhs --enable-cups --sbindir=/sbin/ --sysconfdir=/etc/ --mandir=/usr/share/man/ --localstatedir=/var --prefix=/usr
 
           If there is no error is you should get the following message:
            'configure' finished successfully (1m15.961s)
