@@ -8,10 +8,10 @@ This section describes how to set up Samba as an Active Directory Domain Control
 
 ----------------------------------Starting the process-------------------------------
 Files we are going to edit: 
-  /etc/hosts
-  /etc/resolv.conf
-  /etc/hostname
-  /etc/network/interfaces
+ 1. /etc/hosts
+ 2. /etc/resolv.conf
+ 3.  /etc/hostname
+ 4. /etc/network/interfaces
 
 1. ########################Preparing the host#####################
   Note: All the action we are going to perform in this step requires sudo privileges, so please make sure you have such privilege.
