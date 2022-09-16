@@ -74,12 +74,9 @@ a) - With sudo privileges edit the /etc/hostname file and give a name for your A
 
      Package Dependencies Required to Build Samba
  
-
       ################################Debian / Ubuntu##############################################
-
-      Now let's install the necessary packages to build samba:
-
-        # sudo apt-get install acl attr autoconf bind9utils bison build-essential \
+        
+         # sudo apt-get install acl attr autoconf bind9utils bison build-essential \
           debhelper dnsutils docbook-xml docbook-xsl flex gdb libjansson-dev krb5-user \
           libacl1-dev libaio-dev libarchive-dev libattr1-dev libblkid-dev libbsd-dev \
           libcap-dev libcups2-dev libgnutls28-dev libgpgme-dev libjson-perl python3-iso8601 \
@@ -98,7 +95,21 @@ a) - With sudo privileges edit the /etc/hostname file and give a name for your A
       libxml2-devel libxslt lmdb-devel openldap-devel pam-devel perl \
       perl-ExtUtils-MakeMaker perl-Parse-Yapp popt-devel python3-cryptography \
       python3-dns python3-gpg python36-devel readline-devel rpcgen systemd-devel \
-      tar zlib-devel
+      tar zlib-devel flex bison dbus-devel python3-pyasn1 python3-markdown 
+
+       NB: To install all required packages, you must enable the following repositories:
+          Red Hat Enterprise Linux 8: 
+          1. Base
+          2. AppStream
+          3. CodeReady Linux Builder
+          4. EPEL
+
+           CentOS 8:
+           1. Base
+           2. AppStream
+           3. PowerTools
+           4. EPEL
+         
 
           ############################Optional - My own preference on Debian/Ubuntu##################################
           apt install bind9 bind9utils vim locate firewalld dnsutils net-tools wget curl ntp isc-dhcp-server ntpdate bzip2 -y
@@ -107,10 +118,10 @@ a) - With sudo privileges edit the /etc/hostname file and give a name for your A
           # wget https://download.samba.org/pub/samba/stable/samba-4.17.0.tar.gz
 
           After the download is finished extract the content by enter the following command:
-          # tar xzfv samba-4.15.1.tar.gz
+          # tar xzfv samba-4.17.0.tar.gz
 
           Browse into the folder by entering the following command:
-          # cd samba-4.15.1
+          # cd samba-4.17.0
 
           # Now execute the following command 
           ./configure --enable-debug --enable-selftest --with-ads --with-systemd --with-winbind --enable-fhs --enable-cups --sbindir=/sbin/ --sysconfdir=/etc/ --mandir=/usr/share/man/ --localstatedir=/var --prefix=/usr
