@@ -95,7 +95,7 @@ a) - With sudo privileges edit the /etc/hostname file and give a name for your A
       libxml2-devel libxslt lmdb-devel openldap-devel pam-devel perl \
       perl-ExtUtils-MakeMaker perl-Parse-Yapp popt-devel python3-cryptography \
       python3-dns python3-gpg python36-devel readline-devel rpcgen systemd-devel \
-      tar zlib-devel flex bison dbus-devel python3-pyasn1 python3-markdown 
+      tar zlib-devel flex bison dbus-devel python3-pyasn1 python3-markdown json-devel perl-JSON 
 
        NB: To install all required packages, you must enable the following repositories:
           Red Hat Enterprise Linux 8: 
@@ -109,7 +109,26 @@ a) - With sudo privileges edit the /etc/hostname file and give a name for your A
            2. AppStream
            3. PowerTools
            4. EPEL
-         
+          
+
+          NB: Additional steps for Red Hat based Distros: Enabling PowerTools Repository on Rocky Linux 8
+          Step 1: Enable PowerTools repository
+          $ sudo dnf install dnf-plugins-core
+
+          Step 2: Enable EPEL repository
+          $ sudo dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-8.noarch.rpm
+
+          You can confirm that EPEL is installed by running the command:
+          rpm -qi epel-release
+
+          Step 3: Enable PowerTools repository
+          $ sudo dnf config-manager --set-enabled powertools
+
+          To verify that PowerTools has been enabled, check the list of enabled repositories.
+          $ sudo dnf repolist
+          
+          sudo dnf repolist | grep -i powertools
+
 
           ############################Optional - My own preference on Debian/Ubuntu##################################
           apt install bind9 bind9utils vim locate firewalld dnsutils net-tools wget curl ntp isc-dhcp-server ntpdate bzip2 -y
