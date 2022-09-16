@@ -72,6 +72,11 @@ a) - With sudo privileges edit the /etc/hostname file and give a name for your A
       Let's first update our repository by issuing the following command
         # sudo apt update
 
+     Package Dependencies Required to Build Samba
+ 
+
+      ################################Debian / Ubuntu##############################################
+
       Now let's install the necessary packages to build samba:
 
         # sudo apt-get install acl attr autoconf bind9utils bison build-essential \
@@ -84,13 +89,22 @@ a) - With sudo privileges edit the /etc/hostname file and give a name for your A
           python3-dnspython python3-gpg python3-gpg python3-markdown libtasn1-bin \
           python3-dev xsltproc zlib1g-dev liblmdb-dev lmdb-utils  libdbus-1-dev python3-pyasn1 -y
 
+    
+     ###########################Red Hat Enterprise Linux 8 / CentOS 8 / Rocky Linux 8####################################
 
+      # yum install docbook-style-xsl gcc gdb gnutls-devel gpgme-devel jansson-devel \
+      keyutils-libs-devel krb5-workstation libacl-devel libaio-devel \
+      libarchive-devel libattr-devel libblkid-devel libtasn1 libtasn1-tools \
+      libxml2-devel libxslt lmdb-devel openldap-devel pam-devel perl \
+      perl-ExtUtils-MakeMaker perl-Parse-Yapp popt-devel python3-cryptography \
+      python3-dns python3-gpg python36-devel readline-devel rpcgen systemd-devel \
+      tar zlib-devel
 
-          ############################Optional - My own preference##################################
+          ############################Optional - My own preference on Debian/Ubuntu##################################
           apt install bind9 bind9utils vim locate firewalld dnsutils net-tools wget curl ntp isc-dhcp-server ntpdate bzip2 -y
 
           2b ) - Now download your preferred version of samba - in this case we are going to download the latest version 4.15.1
-          # wget https://download.samba.org/pub/samba/stable/samba-4.15.1.tar.gz
+          # wget https://download.samba.org/pub/samba/stable/samba-4.17.0.tar.gz
 
           After the download is finished extract the content by enter the following command:
           # tar xzfv samba-4.15.1.tar.gz
