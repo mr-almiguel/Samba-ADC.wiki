@@ -33,7 +33,7 @@
       perl-ExtUtils-MakeMaker perl-Parse-Yapp popt-devel python3-cryptography \
       python3-dns python3-gpg python36-devel readline-devel rpcgen systemd-devel \
       tar zlib-devel flex bison dbus-devel python3-pyasn1 python3-markdown json-devel \
-      perl-JSON nfs4-acl-tools libtirpc-devel libtirpc 
+      perl-JSON nfs4-acl-tools libtirpc-devel libtirpc e2fsprogs-devel python3-devel pkgconfig git 
 
        NB: To install all required packages, you must enable the following repositories:
           Red Hat Enterprise Linux 8: 
