@@ -25,6 +25,8 @@
 
     
      ###########################Red Hat Enterprise Linux 8 / CentOS 8 / Rocky Linux 8####################################
+Disclaimer: Most part of this document were adopted from the samba wiki and my personal experience, Test were performed on a Rocky Linux 8.6. Package requirement may change depending on the version you use, please refer to your distro documentation for additional information along with the samba wiki. 
+
 
       # yum install docbook-style-xsl gcc gdb gnutls-devel gpgme-devel jansson-devel \
       keyutils-libs-devel krb5-workstation libacl-devel libaio-devel \
@@ -42,7 +44,7 @@
           3. CodeReady Linux Builder
           4. EPEL
 
-           CentOS 8:
+           CentOS 8/ Rocky Linux 8:
            1. Base
            2. AppStream
            3. PowerTools
