@@ -20,15 +20,22 @@ Prerequisites
 
 
 ### Setting up an Anonymous Read-Only Samba Server
-[global]
-workgroup = DOCS
-netbios name = DOCS_SRV
-security = user
-guest account = nobody # default value
-map to guest = Bad user
+[global]  
+workgroup = DOCS  
+netbios name = DOCS_SRV  
+security = user  
+guest account = nobody # default value  
+map to guest = Bad user  
+log file = /var/log/samba/%m  
+log level = 1  
+server role = standalone server
 
-[data]
-comment = Documentation Samba Server
-path = /export
-read only = yes
+# This share allows anonymous (guest) access without authentication!    
+[data]  
+comment = Documentation Samba Server  
+path = /srv/samba/guest/  
+read only = yes  
 guest ok = yes
+guest only = yes  
+
+        
