@@ -30,12 +30,32 @@ log file = /var/log/samba/%m
 log level = 1  
 server role = standalone server
 
-# This share allows anonymous (guest) access without authentication!    
-[data]  
+
+_This share allows anonymous (guest) access without authentication! _   
+[guest]  
 comment = Documentation Samba Server  
 path = /srv/samba/guest/  
-read only = yes  
+read only = no  
 guest ok = yes
 guest only = yes  
+
+Another example:  
+[share]  
+comment = Ubuntu File Server Share  
+path = /srv/samba/share  
+browsable = yes  
+guest ok = yes  
+read only = no  
+create mask = 0755  
+
+
+Creating a Basic authenticated access 
+[private]  
+path = /srv/samba/private/  
+read only = no  
+inherit permissions = yes  
+valid users = @demoGroup  
+unix password sync = yes  
+
 
         
