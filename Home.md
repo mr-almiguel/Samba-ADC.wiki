@@ -1,5 +1,9 @@
 Welcome to the Samba wiki by **Adilson Miguel**.
 
+This guide helps you to compile a particular [Samba](https://www.samba.org/) version from source which includes smbclient. This may be necessary if the provided version of your OS can not connect to a file server, in particular to older non Microsoft file servers serving SMB only with NT1.
+
+The guide has been tested, is at it is and comes without any warranty.
+
 ## **Brief Introduction about Samba.**
 Samba is the standard Windows interoperability suite of programs for Linux and Unix.
 
@@ -17,3 +21,7 @@ Here I explain how to set up samba to act as:
 1. - Samba AD
 1. - Samba File Server
 1. - Samba Domain Member
+
+
+
+
