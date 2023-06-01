@@ -1,4 +1,4 @@
-# Introduction
+````# Introduction
 This topic describes how to set up a Samba standalone server providing:
 * **Guest access** - a share that is accessible anonymously (_**Access without password**_).
 * **Private Access** - a share that requires authentication against a local user database on the Samba host (**_Access with password_**).
@@ -21,7 +21,8 @@ Prerequisites
 
 ### Setting up an Anonymous Read-Only Samba Server
 [global]
-workgroup = DOCSnetbios name = DOCS_SRV
+workgroup = DOCS
+netbios name = DOCS_SRV
 security = user
 guest account = nobody # default value
 map to guest = Bad user
