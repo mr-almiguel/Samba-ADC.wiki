@@ -13,3 +13,5 @@ As I'm writing this article, the current Stable Release is: Samba 4.18.3 ([Relea
 
 
 Samba Local File-Sharing with Samba
+
+Prerequisites
