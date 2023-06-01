@@ -15,3 +15,19 @@ As I'm writing this article, the current Stable Release is: Samba 4.18.3 ([Relea
 Samba Local File-Sharing with Samba
 
 Prerequisites
+
+
+
+
+### Setting up an Anonymous Read-Only Samba Server
+[global]
+workgroup = DOCSnetbios name = DOCS_SRV
+security = user
+guest account = nobody # default value
+map to guest = Bad user
+
+[data]
+comment = Documentation Samba Server
+path = /export
+read only = yes
+guest ok = yes
