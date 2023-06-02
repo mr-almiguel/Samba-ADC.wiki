@@ -31,7 +31,7 @@ log level = 1
 server role = standalone server
 
 
-_This share allows anonymous (guest) access without authentication! _   
+**This share allows anonymous (guest) access without authentication!**   
 [guest]  
 comment = Documentation Samba Server  
 path = /srv/samba/guest/  
@@ -39,7 +39,7 @@ read only = no
 guest ok = yes
 guest only = yes  
 
-Another example:  
+**Another example:**  
 [share]  
 comment = Ubuntu File Server Share  
 path = /srv/samba/share  
@@ -49,13 +49,33 @@ read only = no
 create mask = 0755  
 
 
-Creating a Basic authenticated access 
+**Creating a Basic authenticated access**  
 [private]  
 path = /srv/samba/private/  
 read only = no  
 inherit permissions = yes  
 valid users = @demoGroup  
 unix password sync = yes  
+
+
+**User and Group-based Share Access**  
+valid users = +SAMDOM\"Domain Users"  
+invalid users = SAMDOM\example_user  
+
+**Host-based Share Access**  
+hosts allow = 127.0.0.1 10.99.0.0/24 GoodHost  
+hosts deny = BadHost  
+
+
+**Advanced share settings**  
+[demo]  
+path = /srv/samba/demo/  
+read only = no  
+force create mode = 0660  
+force directory mode = 2770  
+force user = demoUser  
+force group = demoGroup  
+
 
 
         
