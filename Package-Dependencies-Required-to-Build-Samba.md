@@ -33,7 +33,7 @@ Disclaimer: Most part of this document were adopted from the samba wiki and my p
       libarchive-devel libattr-devel libblkid-devel libtasn1 libtasn1-tools \
       libxml2-devel libxslt lmdb-devel openldap-devel pam-devel perl \
       perl-ExtUtils-MakeMaker perl-Parse-Yapp popt-devel python3-cryptography \
-      python3-dns python3-gpg python36-devel readline-devel rpcgen systemd-devel \
+      python3-dns python3-gpg python3-devel readline-devel rpcgen systemd-devel \
       tar zlib-devel flex bison dbus-devel python3-pyasn1 python3-markdown json-devel \
       perl-JSON nfs4-acl-tools libtirpc-devel libtirpc e2fsprogs-devel python3-devel pkgconfig git 
 
