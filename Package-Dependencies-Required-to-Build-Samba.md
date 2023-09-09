@@ -24,8 +24,8 @@
           python3-dev xsltproc zlib1g-dev liblmdb-dev lmdb-utils  libdbus-1-dev python3-pyasn1 -y
 
     
-     ###########################Red Hat Enterprise Linux 8 / CentOS 8 / Rocky Linux 8####################################
-Disclaimer: Most part of this document were adopted from the samba wiki and my personal experience, Test were performed on a Rocky Linux 8.6. Package requirement may change depending on the version you use, please refer to your distro documentation for additional information along with the samba wiki. 
+     ###########################Red Hat Enterprise Linux 8 / CentOS 8 / Rocky Linux 8/9####################################
+Disclaimer: Most part of this document were adopted from the samba wiki and my personal experience, Test were performed on a Rocky Linux 8.6 and 9. Package requirement may change depending on the version you use, please refer to your distro documentation for additional information along with the samba wiki. 
 
 
       # yum install docbook-style-xsl gcc gdb gnutls-devel gpgme-devel jansson-devel \
@@ -35,7 +35,7 @@ Disclaimer: Most part of this document were adopted from the samba wiki and my p
       perl-ExtUtils-MakeMaker perl-Parse-Yapp popt-devel python3-cryptography \
       python3-dns python3-gpg python3-devel readline-devel rpcgen systemd-devel \
       tar zlib-devel flex bison dbus-devel python3-pyasn1 python3-markdown json-devel \
-      perl-JSON nfs4-acl-tools libtirpc-devel libtirpc e2fsprogs-devel python3-devel pkgconfig git 
+      perl-JSON nfs4-acl-tools libtirpc-devel libtirpc e2fsprogs-devel python3-devel pkgconfig git glusterfs.x86_64 glusterfs-api.x86_64
 
        NB: To install all required packages, you must enable the following repositories:
           Red Hat Enterprise Linux 8: 
@@ -47,8 +47,9 @@ Disclaimer: Most part of this document were adopted from the samba wiki and my p
            CentOS 8/ Rocky Linux 8:
            1. Base
            2. AppStream
-           3. PowerTools
+           3. PowerTools - crb for Rocky Linux 9 and above
            4. EPEL
+
           
 
           NB: Additional steps for Red Hat based Distros: Enabling PowerTools Repository on Rocky Linux 8
@@ -74,13 +75,13 @@ Disclaimer: Most part of this document were adopted from the samba wiki and my p
           apt install bind9 bind9utils vim locate firewalld dnsutils net-tools wget curl ntp isc-dhcp-server ntpdate bzip2 -y
 
           2b ) - Now download your preferred version of samba - in this case we are going to download the latest version 4.15.1
-          # wget https://download.samba.org/pub/samba/stable/samba-4.17.0.tar.gz
+          # wget https://download.samba.org/pub/samba/stable/samba-4.19.0.tar.gz
 
           After the download is finished extract the content by enter the following command:
-          # tar xzfv samba-4.17.0.tar.gz
+          # tar xzfv samba-4.19.0.tar.gz
 
           Browse into the folder by entering the following command:
-          # cd samba-4.17.0
+          # cd samba-4.19.0
 
           # Now execute the following command 
           ./configure --enable-debug --enable-selftest --with-ads --with-systemd --with-winbind --enable-fhs --enable-cups --sbindir=/sbin/ --sysconfdir=/etc/ --mandir=/usr/share/man/ --localstatedir=/var --prefix=/usr
@@ -93,7 +94,7 @@ Disclaimer: Most part of this document were adopted from the samba wiki and my p
           # make
 
           if the make command finishes successfully, the message similar to the below will be displayed:
-          Waf: Leaving directory `/home/downloads/samba-4.15.1/bin/default'
+          Waf: Leaving directory `/home/downloads/samba-4.19.0/bin/default'
           'build' finished successfully (18m48.818s)
 
 
